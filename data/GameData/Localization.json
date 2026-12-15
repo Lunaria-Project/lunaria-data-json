@@ -141,6 +141,34 @@
       1.0
     ],
     [
+      "LibraryMinigameResultPopup.NoRewardTitle",
+      "",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.Title",
+      "",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.Description",
+      "",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.NoRewardDescription",
+      "",
+      "",
+      "",
+      1.0
+    ],
+    [
       "PowderMinigameInfoPopup.TimeGuide",
       "1분이 끝나면 종료!",
       "",
