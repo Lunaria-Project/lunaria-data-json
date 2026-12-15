@@ -437,7 +437,7 @@
       "icon_familiar_recovery01",
       "FamiliarHpRecovery",
       1,
-      0,
+      5,
       0
     ],
     [
@@ -447,7 +447,7 @@
       "icon_familiar_recovery02",
       "FamiliarHpRecovery",
       2,
-      0,
+      100,
       0
     ],
     [
@@ -457,7 +457,7 @@
       "icon_familiar_recovery03",
       "FamiliarHpRecovery",
       3,
-      0,
+      100,
       0
     ],
     [
