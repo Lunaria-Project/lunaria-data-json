@@ -157,57 +157,64 @@
     [
       "ItemType",
       4,
-      "FamiliarHpRecovery",
+      "PlayerHpRecoveryNextDay",
       "EnumData.Enum.ItemType.4",
       ""
     ],
     [
       "ItemType",
       5,
-      "FamiliarTiredRecovery",
+      "FamiliarHpRecovery",
       "EnumData.Enum.ItemType.5",
       ""
     ],
     [
       "ItemType",
       6,
-      "RefinedMaterial",
+      "FamiliarTiredRecovery",
       "EnumData.Enum.ItemType.6",
       ""
     ],
     [
       "ItemType",
       7,
-      "Material",
+      "RefinedMaterial",
       "EnumData.Enum.ItemType.7",
       ""
     ],
     [
       "ItemType",
       8,
-      "Quest",
+      "Material",
       "EnumData.Enum.ItemType.8",
       ""
     ],
     [
       "ItemType",
       9,
-      "Ride",
+      "Quest",
       "EnumData.Enum.ItemType.9",
       ""
     ],
     [
       "ItemType",
       10,
-      "FamiliarCall",
+      "Ride",
       "EnumData.Enum.ItemType.10",
       ""
     ],
     [
       "ItemType",
       11,
-      "ArtifactRateUp",
+      "FamiliarCall",
       "EnumData.Enum.ItemType.11",
+      ""
+    ],
+    [
+      "ItemType",
+      12,
+      "ArtifactRateUp",
+      "EnumData.Enum.ItemType.12",
       ""
     ],
     [

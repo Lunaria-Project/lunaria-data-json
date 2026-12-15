@@ -220,41 +220,46 @@
     "ja": ""
   },
   "EnumData.Enum.ItemType.4": {
-    "ko": "사역마 회복약",
+    "ko": "체력 상한 증가",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.5": {
-    "ko": "사역마 지침 회복약",
+    "ko": "사역마 회복약",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.6": {
-    "ko": "정제된 재료",
+    "ko": "사역마 지침 회복약",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.7": {
-    "ko": "재료",
+    "ko": "정제된 재료",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.8": {
-    "ko": "퀘스트",
+    "ko": "재료",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.9": {
-    "ko": "탈 것",
+    "ko": "퀘스트",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.10": {
-    "ko": "사역마 소환",
+    "ko": "탈 것",
     "en": "",
     "ja": ""
   },
   "EnumData.Enum.ItemType.11": {
+    "ko": "사역마 소환",
+    "en": "",
+    "ja": ""
+  },
+  "EnumData.Enum.ItemType.12": {
     "ko": "마도구 합성 성공 확률 증가",
     "en": "",
     "ja": ""

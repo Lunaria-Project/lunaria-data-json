@@ -5,7 +5,9 @@
     "Description": "local_string;[Id][Order]",
     "IconResourceKey": "string",
     "ItemType": "enum<ItemType>",
-    "Order": "int"
+    "Order": "int",
+    "ItemValue": "int",
+    "DailyUseMaxCount": "int"
   },
   "rows": [
     [
@@ -14,7 +16,9 @@
       "ItemData.Item.1000006.1",
       "icon_solari",
       "MainCoin",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000018,
@@ -22,7 +26,9 @@
       "ItemData.Item.1000018.1",
       "artifact_stick",
       "Artifact",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000019,
@@ -30,7 +36,9 @@
       "ItemData.Item.1000019.2",
       "artifact_powder",
       "Artifact",
-      2
+      2,
+      0,
+      0
     ],
     [
       1000020,
@@ -38,7 +46,9 @@
       "ItemData.Item.1000020.3",
       "artifact_bubblegun",
       "Artifact",
-      3
+      3,
+      0,
+      0
     ],
     [
       1000021,
@@ -46,7 +56,9 @@
       "ItemData.Item.1000021.4",
       "artifact_grinder",
       "Artifact",
-      4
+      4,
+      0,
+      0
     ],
     [
       1000022,
@@ -54,7 +66,9 @@
       "ItemData.Item.1000022.5",
       "artifact_pendant",
       "Artifact",
-      5
+      5,
+      0,
+      0
     ],
     [
       1000041,
@@ -62,7 +76,9 @@
       "ItemData.Item.1000041.6",
       "artifact_powder_skin01",
       "Artifact",
-      6
+      6,
+      0,
+      0
     ],
     [
       1000042,
@@ -70,7 +86,9 @@
       "ItemData.Item.1000042.7",
       "artifact_powder_skin02",
       "Artifact",
-      7
+      7,
+      0,
+      0
     ],
     [
       1000057,
@@ -78,7 +96,9 @@
       "ItemData.Item.1000057.8",
       "artifact_stick_skin02",
       "Artifact",
-      8
+      8,
+      0,
+      0
     ],
     [
       1000123,
@@ -86,7 +106,9 @@
       "ItemData.Item.1000123.9",
       "",
       "Artifact",
-      9
+      9,
+      0,
+      0
     ],
     [
       1000124,
@@ -94,7 +116,9 @@
       "ItemData.Item.1000124.10",
       "",
       "Artifact",
-      10
+      10,
+      0,
+      0
     ],
     [
       1000125,
@@ -102,7 +126,9 @@
       "ItemData.Item.1000125.11",
       "",
       "Artifact",
-      11
+      11,
+      0,
+      0
     ],
     [
       1000126,
@@ -110,7 +136,9 @@
       "ItemData.Item.1000126.12",
       "",
       "Artifact",
-      12
+      12,
+      0,
+      0
     ],
     [
       1000127,
@@ -118,7 +146,9 @@
       "ItemData.Item.1000127.13",
       "",
       "Artifact",
-      13
+      13,
+      0,
+      0
     ],
     [
       1000128,
@@ -126,7 +156,9 @@
       "ItemData.Item.1000128.14",
       "",
       "Artifact",
-      14
+      14,
+      0,
+      0
     ],
     [
       1000129,
@@ -134,7 +166,9 @@
       "ItemData.Item.1000129.15",
       "",
       "Artifact",
-      15
+      15,
+      0,
+      0
     ],
     [
       1000036,
@@ -142,7 +176,9 @@
       "ItemData.Item.1000036.1",
       "icon_basic_glue",
       "Material",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000037,
@@ -150,7 +186,9 @@
       "ItemData.Item.1000037.2",
       "icon_intermediate_glue",
       "Material",
-      2
+      2,
+      0,
+      0
     ],
     [
       1000038,
@@ -158,7 +196,9 @@
       "ItemData.Item.1000038.3",
       "icon_advanced_glue",
       "Material",
-      3
+      3,
+      0,
+      0
     ],
     [
       1000039,
@@ -166,7 +206,9 @@
       "ItemData.Item.1000039.4",
       "icon_mastery_glue",
       "Material",
-      4
+      4,
+      0,
+      0
     ],
     [
       1000058,
@@ -174,7 +216,9 @@
       "ItemData.Item.1000058.5",
       "icon_aurora_parfait",
       "Material",
-      5
+      5,
+      0,
+      0
     ],
     [
       1000059,
@@ -182,7 +226,9 @@
       "ItemData.Item.1000059.6",
       "icon_photo_card_mika",
       "Material",
-      6
+      6,
+      0,
+      0
     ],
     [
       1000060,
@@ -190,7 +236,9 @@
       "ItemData.Item.1000060.7",
       "icon_powder_castle",
       "Material",
-      7
+      7,
+      0,
+      0
     ],
     [
       1000046,
@@ -198,7 +246,9 @@
       "ItemData.Item.1000046.8",
       "icon_powder",
       "Material",
-      8
+      8,
+      0,
+      0
     ],
     [
       1000083,
@@ -206,7 +256,9 @@
       "ItemData.Item.1000083.9",
       "icon_dreambundle",
       "Material",
-      9
+      9,
+      0,
+      0
     ],
     [
       1000085,
@@ -214,7 +266,9 @@
       "ItemData.Item.1000085.10",
       "icon_yarn_ball_skyblue",
       "Material",
-      10
+      10,
+      0,
+      0
     ],
     [
       1000086,
@@ -222,7 +276,9 @@
       "ItemData.Item.1000086.11",
       "icon_yarn_ball_blue",
       "Material",
-      11
+      11,
+      0,
+      0
     ],
     [
       1000087,
@@ -230,7 +286,9 @@
       "ItemData.Item.1000087.12",
       "icon_yarn_ball_green",
       "Material",
-      12
+      12,
+      0,
+      0
     ],
     [
       1000088,
@@ -238,7 +296,9 @@
       "ItemData.Item.1000088.13",
       "icon_yarn_ball_yellow",
       "Material",
-      13
+      13,
+      0,
+      0
     ],
     [
       1000089,
@@ -246,7 +306,9 @@
       "ItemData.Item.1000089.14",
       "icon_yarn_ball_orange",
       "Material",
-      14
+      14,
+      0,
+      0
     ],
     [
       1000090,
@@ -254,7 +316,9 @@
       "ItemData.Item.1000090.15",
       "icon_yarn_ball_pink",
       "Material",
-      15
+      15,
+      0,
+      0
     ],
     [
       1000091,
@@ -262,7 +326,9 @@
       "ItemData.Item.1000091.16",
       "icon_yarn_ball_purple",
       "Material",
-      16
+      16,
+      0,
+      0
     ],
     [
       1000092,
@@ -270,7 +336,9 @@
       "ItemData.Item.1000092.17",
       "icon_yarn_ball_rainbow",
       "Material",
-      17
+      17,
+      0,
+      0
     ],
     [
       1000093,
@@ -278,7 +346,9 @@
       "ItemData.Item.1000093.18",
       "icon_four_seasons_constellation_blanket",
       "Material",
-      18
+      18,
+      0,
+      0
     ],
     [
       1000094,
@@ -286,7 +356,9 @@
       "ItemData.Item.1000094.19",
       "icon_moonlight_in_heaven_blanket",
       "Material",
-      19
+      19,
+      0,
+      0
     ],
     [
       1000095,
@@ -294,7 +366,9 @@
       "ItemData.Item.1000095.20",
       "icon_money_catcher_quilted_blanket",
       "Material",
-      20
+      20,
+      0,
+      0
     ],
     [
       1000096,
@@ -302,7 +376,9 @@
       "ItemData.Item.1000096.21",
       "icon_normandy_goose_feather",
       "Material",
-      21
+      21,
+      0,
+      0
     ],
     [
       1000097,
@@ -310,7 +386,9 @@
       "ItemData.Item.1000097.22",
       "icon_pekin_duck_feather",
       "Material",
-      22
+      22,
+      0,
+      0
     ],
     [
       1000118,
@@ -318,7 +396,9 @@
       "ItemData.Item.1000118.23",
       "icon_material_parchment",
       "Material",
-      23
+      23,
+      0,
+      0
     ],
     [
       1000043,
@@ -326,22 +406,28 @@
       "ItemData.Item.1000043.1",
       "icon_player_recovery01",
       "PlayerHpRecovery",
-      1
+      1,
+      50,
+      0
     ],
     [
       1000098,
       "ItemData.Item.1000098",
       "ItemData.Item.1000098.2",
       "icon_lavender_moon_pillow",
-      "PlayerHpRecovery",
-      2
+      "PlayerHpRecoveryNextDay",
+      2,
+      50,
+      1
     ],
     [
       1000099,
       "ItemData.Item.1000099",
       "ItemData.Item.1000099.3",
       "icon_normandy_body_pillow",
-      "PlayerHpRecovery",
+      "PlayerHpRecoveryNextDay",
+      3,
+      10,
       3
     ],
     [
@@ -350,7 +436,9 @@
       "ItemData.Item.1000044.1",
       "icon_familiar_recovery01",
       "FamiliarHpRecovery",
-      1
+      1,
+      5,
+      0
     ],
     [
       1000061,
@@ -358,7 +446,9 @@
       "ItemData.Item.1000061.2",
       "icon_familiar_recovery02",
       "FamiliarHpRecovery",
-      2
+      2,
+      100,
+      0
     ],
     [
       1000062,
@@ -366,7 +456,9 @@
       "ItemData.Item.1000062.3",
       "icon_familiar_recovery03",
       "FamiliarHpRecovery",
-      3
+      3,
+      100,
+      0
     ],
     [
       1000063,
@@ -374,7 +466,9 @@
       "ItemData.Item.1000063.1",
       "icon_familiar_tired_recovery01",
       "FamiliarTiredRecovery",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000045,
@@ -382,7 +476,9 @@
       "ItemData.Item.1000045.1",
       "icon_yellow_powder",
       "RefinedMaterial",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000064,
@@ -390,7 +486,9 @@
       "ItemData.Item.1000064.2",
       "icon_cotton_powder",
       "RefinedMaterial",
-      2
+      2,
+      0,
+      0
     ],
     [
       1000065,
@@ -398,7 +496,9 @@
       "ItemData.Item.1000065.3",
       "icon_cotton_seed",
       "RefinedMaterial",
-      3
+      3,
+      0,
+      0
     ],
     [
       1000066,
@@ -406,7 +506,9 @@
       "ItemData.Item.1000066.4",
       "icon_sugar_crystal",
       "RefinedMaterial",
-      4
+      4,
+      0,
+      0
     ],
     [
       1000067,
@@ -414,7 +516,9 @@
       "ItemData.Item.1000067.1",
       "icon_ride_cottom_candy",
       "Ride",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000068,
@@ -422,7 +526,9 @@
       "ItemData.Item.1000068.1",
       "icon_familiar_call01",
       "FamiliarCall",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000108,
@@ -430,7 +536,9 @@
       "ItemData.Item.1000108.2",
       "icon_spell_book_familiar_call",
       "FamiliarCall",
-      2
+      2,
+      0,
+      0
     ],
     [
       1000109,
@@ -438,7 +546,9 @@
       "ItemData.Item.1000109.3",
       "icon_spell_book_familiar_call",
       "FamiliarCall",
-      3
+      3,
+      0,
+      0
     ],
     [
       1000110,
@@ -446,7 +556,9 @@
       "ItemData.Item.1000110.4",
       "icon_spell_book_familiar_call",
       "FamiliarCall",
-      4
+      4,
+      0,
+      0
     ],
     [
       1000069,
@@ -454,7 +566,9 @@
       "ItemData.Item.1000069.1",
       "icon_cotton_bottle",
       "Quest",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000100,
@@ -462,7 +576,9 @@
       "ItemData.Item.1000100.1",
       "icon_goodnight_eye_mask",
       "ArtifactRateUp",
-      1
+      1,
+      0,
+      0
     ],
     [
       1000101,
@@ -470,7 +586,9 @@
       "ItemData.Item.1000101.2",
       "icon_cozy_sleep_socks",
       "ArtifactRateUp",
-      2
+      2,
+      0,
+      0
     ]
   ]
 }
