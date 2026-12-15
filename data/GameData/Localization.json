@@ -169,6 +169,13 @@
       1.0
     ],
     [
+      "LibraryMinigameResultPopup.Score",
+      "{0}장 획득",
+      "",
+      "",
+      1.0
+    ],
+    [
       "PowderMinigameInfoPopup.TimeGuide",
       "1분이 끝나면 종료!",
       "",
