@@ -524,6 +524,41 @@
       "",
       "",
       1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.NoRewardTitle",
+      "도서관 미니게임 노리워드 타이틀",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.Title",
+      "도서관 미니게임 타이틀",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.Description",
+      "도서관 미니게임 설명 ({0}) x{1}",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.NoRewardDescription",
+      "도서관 미니게임 노리워드 설명",
+      "",
+      "",
+      1.0
+    ],
+    [
+      "LibraryMinigameResultPopup.Score",
+      "{0}장 획득",
+      "",
+      "",
+      1.0
     ]
   ]
 }
