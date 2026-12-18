@@ -85,6 +85,13 @@
       ""
     ],
     [
+      "NpcMenuFunctionType",
+      8,
+      "ShowSpaceFishingPanel",
+      "",
+      ""
+    ],
+    [
       "CutsceneCommand",
       1,
       "ShowDialog",
@@ -417,6 +424,13 @@
       "MinigameType",
       4,
       "Library",
+      "",
+      ""
+    ],
+    [
+      "MinigameType",
+      5,
+      "SpaceFishing",
       "",
       ""
     ]

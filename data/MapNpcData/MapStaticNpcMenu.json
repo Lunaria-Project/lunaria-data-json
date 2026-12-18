@@ -49,6 +49,16 @@
       1,
       "ShowArtifactPanel",
       0
+    ],
+    [
+      1000131,
+      "",
+      "AlwaysTrue",
+      "",
+      1,
+      1,
+      "ShowSpaceFishingPanel",
+      0
     ]
   ]
 }
