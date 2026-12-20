@@ -59,6 +59,16 @@
       1,
       "ShowSpaceFishingPanel",
       0
+    ],
+    [
+      1000132,
+      "",
+      "AlwaysTrue",
+      "",
+      1,
+      1,
+      "FinishDay",
+      0
     ]
   ]
 }

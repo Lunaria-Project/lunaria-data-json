@@ -92,6 +92,13 @@
       ""
     ],
     [
+      "NpcMenuFunctionType",
+      9,
+      "FinishDay",
+      "",
+      ""
+    ],
+    [
       "CutsceneCommand",
       1,
       "ShowDialog",
