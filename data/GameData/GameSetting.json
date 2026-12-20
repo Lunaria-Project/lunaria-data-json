@@ -8,9 +8,9 @@
   "rows": [
     [
       "int",
-      "SecondsPerGameHour",
-      510.0,
-      "게임 시간 1시간 = 현실 시간 몇 초인지"
+      "RealMinutesPerGameDay",
+      12.0,
+      "게임에서의 하루(StartGameTimeSeconds~EndGameTimeSeconds)가 현실 시간으로 몇 분인지"
     ],
     [
       "int",
