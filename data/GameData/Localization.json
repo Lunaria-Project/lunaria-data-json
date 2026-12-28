@@ -559,6 +559,41 @@
       "",
       "",
       1.0
+    ],
+    [
+      "ToastMessage.NeedStick",
+      "스틱 아티팩트가 필요합니다.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ToastMessage.NeedPowder",
+      "파우더 아티팩트가 필요합니다.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ToastMessage.NeedBubbleGun",
+      "버블건 아티팩트가 필요합니다.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ToastMessage.NeedGrinder",
+      "그라인더 아티팩트가 필요합니다.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ToastMessage.NeedPendant",
+      "펜던트 아티팩트가 필요합니다.",
+      "",
+      "",
+      ""
     ]
   ]
 }
