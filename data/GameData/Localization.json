@@ -565,35 +565,35 @@
       "스틱 아티팩트가 필요합니다.",
       "",
       "",
-      ""
+      1.0
     ],
     [
       "ToastMessage.NeedPowder",
       "파우더 아티팩트가 필요합니다.",
       "",
       "",
-      ""
+      1.0
     ],
     [
       "ToastMessage.NeedBubbleGun",
       "버블건 아티팩트가 필요합니다.",
       "",
       "",
-      ""
+      1.0
     ],
     [
       "ToastMessage.NeedGrinder",
       "그라인더 아티팩트가 필요합니다.",
       "",
       "",
-      ""
+      1.0
     ],
     [
       "ToastMessage.NeedPendant",
       "펜던트 아티팩트가 필요합니다.",
       "",
       "",
-      ""
+      1.0
     ]
   ]
 }
