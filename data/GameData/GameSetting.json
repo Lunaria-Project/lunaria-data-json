@@ -167,6 +167,12 @@
       "FamiliarWorkingConsumingHp",
       40.0,
       "사역마가 아르바이트하면 소요되는 hp"
+    ],
+    [
+      "int",
+      "SpaceFishingCastHp",
+      10.0,
+      "우주낚시에서 낚시 1회에 깎이는 hp"
     ]
   ]
 }
