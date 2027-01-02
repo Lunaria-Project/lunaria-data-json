@@ -10,63 +10,63 @@
     [
       "ArtifactCraftConfirmPopup.CancelButton",
       "뒤로 돌아가기",
-      "",
+      "Go Back",
       "",
       ""
     ],
     [
       "ArtifactCraftConfirmPopup.ConfirmButton",
       "가보자고",
-      "",
+      "Let's Do It",
       "",
       ""
     ],
     [
       "ArtifactCraftConfirmPopup.Title",
       "마도구를 제작하시겠습니까?",
-      "",
+      "Craft this artifact?",
       "",
       ""
     ],
     [
       "ArtifactCraftPaymentPopup.CardButton",
       "카로 결재하기",
-      "",
+      "Pay by Card",
       "",
       ""
     ],
     [
       "ArtifactCraftPaymentPopup.CardDisabledButton",
       "카드로 결재가 될리가 있나 얼른 돈 벌어라 주인공",
-      "",
+      "As if your card would go through! Go earn some money, heroine!",
       "",
       ""
     ],
     [
       "ArtifactCraftPaymentPopup.SolarButton",
       "솔라로 결재하기",
-      "",
+      "Pay with Solari",
       "",
       ""
     ],
     [
       "ArtifactCraftPaymentPopup.Title",
       "결재 수단을 선택해주세요",
-      "",
+      "Choose a payment method.",
       "",
       ""
     ],
     [
       "ArtifactCraftPopup.PressTitle",
       "스틱 틀을 움직여서 찍어주세요!",
-      "",
+      "Move the wand mold and press it down!",
       "",
       ""
     ],
     [
       "ArtifactCraftPopup.ShakeTitle",
       "브루와 재료를 막대로 섞어주세요",
-      "",
+      "Stir the brew and ingredients with the stick!",
       "",
       ""
     ],
@@ -80,98 +80,98 @@
     [
       "ArtifactCraftResultPopup.RetryButton",
       "다시 만들기",
-      "",
+      "Craft Again",
       "",
       ""
     ],
     [
       "ArtifactCraftResultPopup.SuccessTitle",
       "제작 성공!",
-      "",
+      "Craft Successful!",
       "",
       ""
     ],
     [
       "ArtifactEquippedMark",
       "E",
-      "",
+      "E",
       "",
       ""
     ],
     [
       "ArtifactFusion.UnknownMaterial",
       "?",
-      "",
+      "?",
       "",
       ""
     ],
     [
       "ArtifactFusionConfirmPopup.CancelButton",
       "뒤로 돌아가기",
-      "",
+      "Go Back",
       "",
       ""
     ],
     [
       "ArtifactFusionConfirmPopup.ConfirmButton",
       "가보자고",
-      "",
+      "Let's Do It",
       "",
       ""
     ],
     [
       "ArtifactFusionConfirmPopup.Title",
       "마도구를 합성 하시겠습니까?",
-      "",
+      "Fuse these artifacts?",
       "",
       ""
     ],
     [
       "ArtifactFusionPaymentPopup.CardButton",
       "카로 결재하기",
-      "",
+      "Pay by Card",
       "",
       ""
     ],
     [
       "ArtifactFusionPaymentPopup.CardDisabledButton",
       "카드로 결재가 될리가 있나 얼른 돈 벌어라 주인공",
-      "",
+      "As if your card would go through! Go earn some money, heroine!",
       "",
       ""
     ],
     [
       "ArtifactFusionPaymentPopup.SolarButton",
       "솔라로 결재하기",
-      "",
+      "Pay with Solari",
       "",
       ""
     ],
     [
       "ArtifactFusionPaymentPopup.Title",
       "결재 수단을 선택해주세요",
-      "",
+      "Choose a payment method.",
       "",
       ""
     ],
     [
       "ArtifactFusionPopup.PressTitle",
       "스틱 틀을 움직여서 찍어주세요!",
-      "",
+      "Move the wand mold and press it down!",
       "",
       ""
     ],
     [
       "ArtifactFusionPopup.ShakeTitle",
       "브루와 재료를 막대로 섞어주세요",
-      "",
+      "Stir the brew and ingredients with the stick!",
       "",
       ""
     ],
     [
       "ArtifactFusionResultPopup.CloseButton",
       "창 닫기",
-      "",
+      "Close",
       "",
       ""
     ],
@@ -185,483 +185,483 @@
     [
       "ArtifactFusionResultPopup.FailTitle",
       "제작 실패!!",
-      "",
+      "Crafting Failed!!",
       "",
       ""
     ],
     [
       "ArtifactFusionResultPopup.MaterialBroken",
       "재료로 사용한 마도구가 고장났습니다",
-      "",
+      "The artifact used as material has broken.",
       "",
       ""
     ],
     [
       "ArtifactFusionResultPopup.MaterialLost",
       "재료로 사용한 마도구가 사라졌습니다",
-      "",
+      "The artifact used as material has vanished.",
       "",
       ""
     ],
     [
       "ArtifactFusionResultPopup.MaterialPreserved",
       "재료가 보존되었어요!",
-      "",
+      "Your materials were preserved!",
       "",
       ""
     ],
     [
       "ArtifactFusionResultPopup.RetryButton",
       "다시 만들기",
-      "",
+      "Try Again",
       "",
       ""
     ],
     [
       "ArtifactFusionResultPopup.SuccessTitle",
       "합성 성공!",
-      "",
+      "Fusion Successful!",
       "",
       ""
     ],
     [
       "ArtifactPanel.AutoFillButton",
       "버튼버튼",
-      "",
+      "Auto-Fill",
       "",
       ""
     ],
     [
       "ArtifactPanel.AutoFillDisabledButton",
       "재료부터 구해라 아르바이트를 해라 새턴아ㄱ",
-      "",
+      "Get some ingredients first! Back to your part-time job, Saturn!",
       "",
       ""
     ],
     [
       "ArtifactPanel.Craft.CraftButton",
       "제작하기",
-      "",
+      "Craft",
       "",
       ""
     ],
     [
       "ArtifactPanel.Craft.List",
       "레시피 목록",
-      "",
+      "Recipes",
       "",
       ""
     ],
     [
       "ArtifactPanel.EmptyGuide",
       "만들 수 있는게 없어요",
-      "",
+      "There's nothing you can make.",
       "",
       ""
     ],
     [
       "ArtifactPanel.EmptyTitle",
       "텅...",
-      "",
+      "Empty...",
       "",
       ""
     ],
     [
       "ArtifactPanel.Fusion.FusionButton",
       "합성하기",
-      "",
+      "Fuse",
       "",
       ""
     ],
     [
       "ArtifactPanel.MaterialList",
       "보유 재료",
-      "",
+      "Materials",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Complete.Description",
       "완성된 마도구를 확인하세요.",
-      "",
+      "Check out your finished artifact.",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Complete.Title",
       "제작 완료",
-      "",
+      "Crafting Complete",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Lever.Description",
       "마법진이 새겨진 제작판이 솟아 오릅니다.",
-      "",
+      "A crafting plate engraved with a magic circle rises up.",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Lever.Title",
       "제작판 레버 올리기",
-      "",
+      "Raise the Plate Lever",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Placement.Description",
       "마법진에 재료를 올립니다.",
-      "",
+      "Place the ingredients on the magic circle.",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Placement.Title",
       "재료 배치",
-      "",
+      "Place Ingredients",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Stir.Description",
       "주걱을 움직여 재료를 섞어주세요.",
-      "",
+      "Move the spatula to mix the ingredients.",
       "",
       ""
     ],
     [
       "ArtifactPanel.Phase.Stir.Title",
       "주걱을 잡고 좌우로 저어주세요",
-      "",
+      "Grab the spatula and stir side to side",
       "",
       ""
     ],
     [
       "ArtifactPanel.Tab.Craft",
       "마도구 제작",
-      "",
+      "Craft Artifact",
       "",
       ""
     ],
     [
       "ArtifactPanel.Tab.Fusion",
       "마도구 합성",
-      "",
+      "Fuse Artifacts",
       "",
       ""
     ],
     [
       "ArtifactPanel.Tab.RandomCraft",
       "랜덤 마도구 제작",
-      "",
+      "Random Craft",
       "",
       ""
     ],
     [
       "BlanketMinigame.Magic.Fat",
       "찌우기",
-      "",
+      "Fatten Up",
       "",
       ""
     ],
     [
       "BlanketMinigame.Magic.Pick",
       "줍기",
-      "",
+      "Pick Up",
       "",
       ""
     ],
     [
       "BlanketMinigame.Magic.Shake",
       "찌우기",
-      "",
+      "Shake",
       "",
       ""
     ],
     [
       "BlanketMinigame.MagicList",
       "마법 목록",
-      "",
+      "Spells",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.BottomGuide",
       "오리가 형광 분홍으로 빛날 때 털면 큰 깃털이 15개 더 나와!",
-      "",
+      "Shake the duck when it glows neon pink for 15 extra big feathers!",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.Guide1",
       "옥수수알, 클로버로 통통하게 찌우고",
-      "",
+      "Plump them up with corn and clover",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.Guide2",
       "수영자, 장난감, 댄스, 잠자기로 털 털기",
-      "",
+      "Swimming, toys, dancing, naps: shake that fluff loose",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.Guide3",
       "날리는 깃털은 버블건으로 쏙쏙!",
-      "",
+      "Catch drifting feathers with your bubble gun!",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.RewardGuide",
       "보상: 폭신한 꿈뭉치들",
-      "",
+      "Reward: Fluffy Dream Puffs",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.TimeGuide",
       "2분이 끝나면 종료!",
-      "",
+      "Ends after 2 minutes!",
       "",
       ""
     ],
     [
       "BlanketMinigameInfoPopup.Title",
       "아르바이트 인수인계서",
-      "",
+      "Part-Time Job Handover Notes",
       "",
       ""
     ],
     [
       "CancelButton",
       "취소",
-      "",
+      "Cancel",
       "",
       1.0
     ],
     [
       "ConfirmButton",
       "확인",
-      "",
+      "Confirm",
       "",
       1.0
     ],
     [
       "CottonCandyMinigame.SpaceBar",
       "SpaceBar",
-      "",
+      "SpaceBar",
       "",
       ""
     ],
     [
       "CottonCandyMinigame.Step1",
       "색상을 선택해주세요.",
-      "",
+      "Choose a color.",
       "",
       1.0
     ],
     [
       "CottonCandyMinigame.Step2",
       "모양을 선택해주세요.",
-      "",
+      "Choose a shape.",
       "",
       1.0
     ],
     [
       "CottonCandyMinigameInfoPopup.Title",
       "미카 대신 솜사탕 DJ가 되어줘!",
-      "",
+      "Be the cotton candy DJ for Mika!",
       "",
       ""
     ],
     [
       "CottonCandyMinigameResultPopup.Description",
       "보답으로 꿈뭉치를 받았습니다",
-      "",
+      "You received Dream Puffs as thanks.",
       "",
       1.0
     ],
     [
       "CottonCandyMinigameResultPopup.NoRewardDescription",
       "보답으로 받은 것이 없습니다.",
-      "",
+      "You didn't receive anything in return.",
       "",
       1.0
     ],
     [
       "CottonCandyMinigameResultPopup.NoRewardNpc",
       "내 업장을 망치지마",
-      "",
+      "Don't ruin my shop.",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.DailyRate",
       "Daily Rate",
-      "",
+      "Daily Rate",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.DetailButton",
       "자세히 보기",
-      "",
+      "View Details",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.Job",
       "Job",
-      "",
+      "Job",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.Price",
       "Price",
-      "",
+      "Price",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.Product",
       "Product",
-      "",
+      "Product",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.ProductIncome",
       "Daily Income",
-      "",
+      "Daily Income",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.Products",
       "Products",
-      "",
+      "Products",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.Work",
       "Work",
-      "",
+      "Work",
       "",
       ""
     ],
     [
       "DailyReceiptPopup.WorkIncome",
       "Daily income",
-      "",
+      "Daily income",
       "",
       ""
     ],
     [
       "DayFormat",
       "D+{0}",
-      "",
+      "D+{0}",
       "",
       1.0
     ],
     [
       "Familiar.CallMessage",
       "{0}을/를 사용하여 {1}를 소환하시겠습니까?",
-      "",
+      "Use {0} to summon {1}?",
       "",
       1.0
     ],
     [
       "Familiar.DuplicationWarning",
       "해당 사역마를 이미 지니고 있습니다.",
-      "",
+      "You already have this familiar.",
       "",
       1.0
     ],
     [
       "Familiar.EmptySlotMessage",
       "소환할 사역마를 선택해주세요.",
-      "",
+      "Choose a familiar to summon.",
       "",
       1.0
     ],
     [
       "Familiar.EmptySlotNoFamiliarMessage",
       "소환할 수 있는 사역마가 없습니다.",
-      "",
+      "You have no familiars to summon.",
       "",
       1.0
     ],
     [
       "Familiar.ExcessCountWarning",
       "사역마를 더 이상 소환할 수 없습니다.",
-      "",
+      "You can't summon any more familiars.",
       "",
       1.0
     ],
     [
       "Familiar.LockedSlotMessage",
       "소환 바구니 개수를 늘릴 수 있는 아이템이 없습니다.",
-      "",
+      "You don't have an item that adds summoning baskets.",
       "",
       1.0
     ],
     [
       "Familiar.SetIdleState",
       "{0}을/를 바구니로 보낼까요?",
-      "",
+      "Send {0} back to the basket?",
       "",
       1.0
     ],
     [
       "Familiar.SetSummonedState",
       "{0}와/과 동행하시겠습니까?",
-      "",
+      "Take {0} along with you?",
       "",
       1.0
     ],
     [
       "FamiliarSelectPopup.BottomGuide",
       "지금 보내면 ({0}) 후에 복귀해요",
-      "",
+      "If sent now, returns in ({0})",
       "",
       1.0
     ],
     [
       "FamiliarSelectPopup.CancelButton",
       "뒤로가기",
-      "",
+      "Back",
       "",
       ""
     ],
     [
       "FamiliarSelectPopup.ConfirmButton",
       "사역마 시키기",
-      "",
+      "Send Familiar",
       "",
       ""
     ],
     [
       "FamiliarSelectPopup.NotSelectMessage",
       "사역마를 선택해주세요.",
-      "",
+      "Please choose a familiar.",
       "",
       1.0
     ],
     [
       "FamiliarSelectPopup.Title",
       "아르바이트를 대신할 사역마를 골라주세요.",
-      "",
+      "Choose a familiar to cover your shift.",
       "",
       ""
     ],
     [
       "FamiliarSelectPopup.WorkingTimeMessage",
       "지금 보내면 {0} 시간 후에 복귀해요.",
-      "",
+      "If sent now, returns in {0} hour(s).",
       "",
       1.0
     ],
@@ -682,126 +682,126 @@
     [
       "InventoryPopup.EmptyGuide",
       "해당하는 아이템이 없어요",
-      "",
+      "No matching items",
       "",
       ""
     ],
     [
       "InventoryPopup.Filter.All",
       "전체",
-      "",
+      "All",
       "",
       ""
     ],
     [
       "InventoryPopup.Filter.Artifact",
       "장비",
-      "",
+      "Gear",
       "",
       ""
     ],
     [
       "InventoryPopup.Filter.Material",
       "재료",
-      "",
+      "Materials",
       "",
       ""
     ],
     [
       "InventoryPopup.Filter.Quest",
       "퀘스트",
-      "",
+      "Quest",
       "",
       ""
     ],
     [
       "InventoryPopup.ItemCountZero",
       "아이템의 개수가 0개입니다.",
-      "",
+      "You have 0 of this item.",
       "",
       1.0
     ],
     [
       "ItemCount1",
       "x{0}",
-      "",
+      "x{0}",
       "",
       1.0
     ],
     [
       "Key.A",
       "A",
-      "",
+      "A",
       "",
       ""
     ],
     [
       "Key.D",
       "D",
-      "",
+      "D",
       "",
       ""
     ],
     [
       "Key.E",
       "E",
-      "",
+      "E",
       "",
       ""
     ],
     [
       "Key.Esc",
       "ESC",
-      "",
+      "ESC",
       "",
       ""
     ],
     [
       "Key.F",
       "F",
-      "",
+      "F",
       "",
       ""
     ],
     [
       "Key.S",
       "S",
-      "",
+      "S",
       "",
       ""
     ],
     [
       "Key.SpaceBar",
       "Space Bar",
-      "",
+      "Space Bar",
       "",
       ""
     ],
     [
       "Key.Tab",
       "Tab",
-      "",
+      "Tab",
       "",
       ""
     ],
     [
       "Key.W",
       "W",
-      "",
+      "W",
       "",
       ""
     ],
     [
       "LibraryMinigameInfoPopup.Description",
       "일반책은 같은 색이나 같은 문양으로 세 권을 모으세요. 번호책은 색과 문양이 모두 같은 세 권을 왼쪽부터 I, II, III 순서로 꽂으세요.",
-      "",
+      "For regular books, collect three of the same color or the same pattern. For numbered books, shelve three that match in both color and pattern from left to right in the order I, II, III.",
       "",
       ""
     ],
     [
       "LibraryMinigameInfoPopup.Title",
       "도서관 · 책 정리 방법",
-      "",
+      "Library · How to Sort Books",
       "",
       ""
     ],
@@ -829,7 +829,7 @@
     [
       "LibraryMinigameResultPopup.Score",
       "{0}장 획득",
-      "",
+      "{0} sheets",
       "",
       1.0
     ],
@@ -843,511 +843,511 @@
     [
       "Minigame.Slime.Score",
       "{0}방울",
-      "",
+      "{0} drops",
       "",
       1.0
     ],
     [
       "MinigameNotEnoughHpWarning",
       "Hp가 부족하여 미니게임을 시작할 수 없습니다.",
-      "",
+      "You don't have enough HP to start the minigame.",
       "",
       1.0
     ],
     [
       "MinigameReadyPopup.FamiliarButton",
       "사역마 시키기",
-      "",
+      "Send Familiar",
       "",
       ""
     ],
     [
       "MinigameReadyPopup.StartButton",
       "아르바이트 시작",
-      "",
+      "Start Shift",
       "",
       ""
     ],
     [
       "MinigameResultPopup.NoRewardButton",
       "확인",
-      "",
+      "OK",
       "",
       1.0
     ],
     [
       "MinigameResultPopup.NoRewardTitle",
       "아르바이트 완료?",
-      "",
+      "Shift Complete?",
       "",
       1.0
     ],
     [
       "MinigameResultPopup.RestartButton",
       "다시하기",
-      "",
+      "Retry",
       "",
       ""
     ],
     [
       "MinigameResultPopup.RewardButton",
       "보상 수령",
-      "",
+      "Claim Reward",
       "",
       1.0
     ],
     [
       "MinigameResultPopup.Title",
       "아르바이트 완료!",
-      "",
+      "Shift Complete!",
       "",
       1.0
     ],
     [
       "New",
       "New",
-      "",
+      "New",
       "",
       ""
     ],
     [
       "NpcCompass.Talk",
       "...",
-      "",
+      "...",
       "",
       ""
     ],
     [
       "NpcSelectionPopup.ExitButton",
       "대화 마치기",
-      "",
+      "End Conversation",
       "",
       ""
     ],
     [
       "OptionPopup.FullScreen",
       "전체 화면",
-      "",
+      "Full Screen",
       "",
       ""
     ],
     [
       "OptionPopup.GoToTitle",
       "타이틀로",
-      "",
+      "Return to Title",
       "",
       ""
     ],
     [
       "OptionPopup.Language",
       "언어",
-      "",
+      "Language",
       "",
       ""
     ],
     [
       "OptionPopup.Language.En",
       "English",
-      "",
+      "English",
       "",
       ""
     ],
     [
       "OptionPopup.Language.Ja",
       "Japanese",
-      "",
+      "Japanese",
       "",
       ""
     ],
     [
       "OptionPopup.Language.Ko",
       "한국어",
-      "",
+      "한국어",
       "",
       ""
     ],
     [
       "OptionPopup.Quit",
       "게임 종료",
-      "",
+      "Quit Game",
       "",
       ""
     ],
     [
       "OptionPopup.ScreenMode",
       "화면 모드",
-      "",
+      "Display Mode",
       "",
       ""
     ],
     [
       "OptionPopup.Title",
       "옵션",
-      "",
+      "Options",
       "",
       ""
     ],
     [
       "OptionPopup.Windowed",
       "창 모드",
-      "",
+      "Windowed",
       "",
       ""
     ],
     [
       "OptionPopup.WindowSize",
       "창 크기",
-      "",
+      "Window Size",
       "",
       ""
     ],
     [
       "PaymentSequence.SkipButton",
       "건너뛰기",
-      "",
+      "Skip",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.BottomGuide",
       "사역마들을 잘못 전송하면 모은 파우더 가루가 사라지니까 조심해!",
-      "",
+      "Send familiars to the wrong place and you'll lose the powder you've collected, so be careful!",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.Guide1",
       "파란 사역마는 천계 포탈로!",
-      "",
+      "Blue familiars go to the Heaven Portal!",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.Guide2",
       "분홍 사역마는 마 포탈로!",
-      "",
+      "Pink familiars go to the Demon Portal!",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.Guide3",
       "초록 사역마는 다시 파우더 룸으로",
-      "",
+      "Green familiars go back to the Powder Room",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.RewardGuide",
       "보상: 모은 파우더",
-      "",
+      "Reward: Collected Powder",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.TimeGuide",
       "1분이 끝나면 종료!",
-      "",
+      "Ends after 1 minute!",
       "",
       ""
     ],
     [
       "PowderMinigameInfoPopup.Title",
       "나 대신 포탈로 전송 부탁해!",
-      "",
+      "Handle the portal transfers for me!",
       "",
       ""
     ],
     [
       "PowderMinigameResultPopup.Description",
       "보답으로 파우더 가루를 받았습니다",
-      "",
+      "You received powder as thanks.",
       "",
       1.0
     ],
     [
       "PowderMinigameResultPopup.NoRewardDescription",
       "보답 받은 것이 없습니다.",
-      "",
+      "You didn't receive anything in return.",
       "",
       1.0
     ],
     [
       "PowderMinigameResultPopup.NoRewardNpc",
       "넌.. 그냥 안 나오는게 좋겠다.",
-      "",
+      "You... might be better off not coming in.",
       "",
       ""
     ],
     [
       "ShopEndPopup.Description",
       "상점 운영 시간이 종료되었습니다!",
-      "",
+      "The shop is now closed!",
       "",
       1.0
     ],
     [
       "ShoppingSquare.Close",
       "Close",
-      "",
+      "Close",
       "",
       ""
     ],
     [
       "ShoppingSquare.ClosedShop",
       "상점이 준비중이에요!",
-      "",
+      "This shop is getting ready to open!",
       "",
       1.0
     ],
     [
       "ShoppingSquare.Open",
       "Open",
-      "",
+      "Open",
       "",
       ""
     ],
     [
       "ShopPopup.InsufficientPriceItem",
       "보유한 재화가 부족하다는 내용",
-      "",
+      "You don't have enough to buy this.",
       "",
       1.0
     ],
     [
       "ShopPopup.PurchaseButton",
       "구매하기",
-      "",
+      "Buy",
       "",
       ""
     ],
     [
       "ShopPopup.PurchasedAllGuide",
       "이 상품은 총 구매 가능한 양이 정해져 있고, 이미 모두 구매했다는 내용",
-      "",
+      "You've already bought the maximum amount of this item.",
       "",
       1.0
     ],
     [
       "ShopPopup.PurchasedAllTodayGuide",
       "오늘 구매 가능한 양 모두 구매했다는 내용",
-      "",
+      "You've bought all you can today.",
       "",
       1.0
     ],
     [
       "ShopPopup.SoldOut",
       "SoldOut",
-      "",
+      "Sold Out",
       "",
       ""
     ],
     [
       "ShortcutPopup.ShortcutButton",
       "이동",
-      "",
+      "Go",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.BottomGuide",
       "착한 슬라임을 제거하면 점수가 차감되니까 조심해!",
-      "",
+      "Careful! Removing good slimes costs you points!",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.Guide1",
       "슬라임 레벨에 맞춰서 버블건으로 공격!!",
-      "",
+      "Match the slime's level and blast it with your bubble gun!!",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.Guide2",
       "슬라임은 방 이곳저곳에서 출몰해",
-      "",
+      "Slimes pop up all over the room",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.Guide3",
       "나쁜 슬라임과 착한 슬라임이 있다는거 잊지 말기",
-      "",
+      "Remember, there are bad slimes and good slimes",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.RewardGuide",
       "보상: 슬라임 접착제",
-      "",
+      "Reward: Slime Glue",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.TimeGuide",
       "1분이 끝나면 종료!",
-      "",
+      "Ends after 1 minute!",
       "",
       ""
     ],
     [
       "SlimeMinigameInfoPopup.Title",
       "슬라임을 때려잡자",
-      "",
+      "Smash Those Slimes",
       "",
       ""
     ],
     [
       "SlimeMinigameResultPopup.Description",
       "({0})이/가 완성되었어요",
-      "",
+      "({0}) is ready!",
       "",
       1.0
     ],
     [
       "SlimeMinigameResultPopup.NoRewardDescription",
       "접착제 생산에 실패했습니다! 슬라임이 너무 귀여웠나요?",
-      "",
+      "Glue production failed! Were the slimes just too cute?",
       "",
       1.0
     ],
     [
       "SlimeMinigameResultPopup.NoRewardTitle",
       "슬라임 보호 협회 회장님",
-      "",
+      "President of the Slime Protection Society",
       "",
       1.0
     ],
     [
       "SlimeMinigameResultPopup.Title",
       "캐치캐치 슬라임 박멸완료!",
-      "",
+      "Catchy-Catchy Slimes Exterminated!",
       "",
       1.0
     ],
     [
       "SpaceFishing.Exclamation",
       "!",
-      "",
+      "!",
       "",
       ""
     ],
     [
       "SpaceFishing.Guide.Cast",
       "찌 던지기, 판정",
-      "",
+      "Cast, Time Your Catch",
       "",
       ""
     ],
     [
       "SpaceFishing.Guide.Quit",
       "그만하기",
-      "",
+      "Quit",
       "",
       ""
     ],
     [
       "SpaceFishing.Guide.Retrieve",
       "찌 회수하기",
-      "",
+      "Reel In Bobber",
       "",
       ""
     ],
     [
       "SpaceFishing.Guide.Title",
       "조작/키 가이드",
-      "",
+      "Controls",
       "",
       ""
     ],
     [
       "SpaceFishing.Success",
       "성공!",
-      "",
+      "Success!",
       "",
       ""
     ],
     [
       "SpaceFishingResultPopup.Empty",
       "획득한 아이템이 없습니다.",
-      "",
+      "No items obtained.",
       "",
       ""
     ],
     [
       "SpaceFishingResultPopup.Title",
       "우주낚시 결과",
-      "",
+      "Space Fishing Results",
       "",
       ""
     ],
     [
       "SpaceFishingRewardPopup.Empty",
       "획득한 아이템이 없습니다.",
-      "",
+      "No items obtained.",
       "",
       ""
     ],
     [
       "SpaceFishingRewardPopup.Title",
       "획득 아이템",
-      "",
+      "Items Obtained",
       "",
       ""
     ],
     [
       "TitleMainPanel.CheatButton",
       "치트로 시작",
-      "",
+      "Start with Cheats",
       "",
       ""
     ],
     [
       "TitleMainPanel.LoadButton",
       "이어하기",
-      "",
+      "Continue",
       "",
       ""
     ],
     [
       "TitleMainPanel.StartButton",
       "새로 시작",
-      "",
+      "New Game",
       "",
       ""
     ],
     [
       "ToastMessage.NeedBubbleGun",
       "버블건 아티팩트가 필요합니다.",
-      "",
+      "You need a Bubble Gun artifact.",
       "",
       1.0
     ],
     [
       "ToastMessage.NeedGrinder",
       "그라인더 아티팩트가 필요합니다.",
-      "",
+      "You need a Grinder artifact.",
       "",
       1.0
     ],
     [
       "ToastMessage.NeedPendant",
       "펜던트 아티팩트가 필요합니다.",
-      "",
+      "You need a Pendant artifact.",
       "",
       1.0
     ],
     [
       "ToastMessage.NeedPowder",
       "파우더 아티팩트가 필요합니다.",
-      "",
+      "You need a Powder artifact.",
       "",
       1.0
     ],
     [
       "ToastMessage.NeedStick",
       "스틱 아티팩트가 필요합니다.",
-      "",
+      "You need a Wand artifact.",
       "",
       1.0
     ]
